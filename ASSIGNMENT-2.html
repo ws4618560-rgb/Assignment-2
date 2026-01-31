@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Infomation Form</title>
+</head>
+<body >
+    <form action="/submit-form" method="post" style="border:solid;border-color:crimson;padding-left: 20px;
+    padding: right 60px; ;"> 
+    <h1>Student Information Form</h1>
+    <fieldset>
+     <legend>Personal Information</legend>
+     <label for="name">FULL NAME:</label>
+     <br>
+     <br>
+     <input type="text"id="name"placeholder="Enter Your Name"required><br><br>
+     <label for="email">EMAIL:</label><br><br>
+     <input type="email"id="email"placeholder="Enter Your Email"required><br><br>
+     <label for="contact">CONTACT NO:</label><br><br>
+     <input type="contact"id="contact"placeholder="Enter Your Contact No"required><br><br>
+     </fieldset><br>
+     <fieldset>
+        <legend>Subjects</legend>
+        <label for="Mathematics"><input type="checkbox"id="Mathematics"value="Mathematics"required>
+        Mathematics</label><br>
+        <label for="Physics"><input type="checkbox"id="Physics"value="Physics"required>
+        Physics</label><br>
+        <label for="Computer Science"><input type="checkbox"id="Computer Science"
+            value="Computer Science"required>Computer Science</label><br>
+        <label for="Chemistry"><input type="checkbox"id="Chemistry"value="Chemistry"required>
+       Chemistry</label><br>
+     </fieldset><br>
+     <fieldset>
+        <legend>Semester</legend>
+        <label for="Semester">Select Semester:</label><br>
+        <select id="Semester"value="Semester"required><br>
+           <option value="">--select Semester--</option> 
+            <option value="1st">1st</option>
+             <option value="2nd">2nd</option>
+              <option value="3rd">3rd</option>
+               <option value="4th">4th</option>
+                <option value="5th">5th</option>
+                 <option value="6th">6th</option>
+                  <option value="7th">7th</option>
+                   <option value="7th">8th</option>
+
+        </select>
+     </fieldset><br>
+     <fieldset>
+        <legend>Discipline</legend>
+        <label for="Discipline">Select Discipline:</label><br>
+        <select id="Discipline"value="Discipline"required><br>
+            <option value="">--Select Discipline--</option><br>
+            <option value="bscs">BSCS</option><br>
+             <option value="bsit">BSIT</option><br>
+             <option value="bse">BSE</option><br>
+             <option value="bsee">BSEE</option><br>
+             
+        </select>
+     </fieldset><br><br>
+     <input type="submit"value="Register"><br><br>
+    </form>
+</body>
+</html>
